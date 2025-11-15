@@ -11,7 +11,7 @@ const Hero = () => {
   const [showRegistration, setShowRegistration] = useState(false);
   
   return (
-    <section className="relative pt-32 pb-20 overflow-hidden">
+    <section className="relative pt-32 md:pt-40 pb-20 overflow-hidden mt-16">
       {/* Background Elements */}
       <div className="absolute inset-0 bg-gradient-to-br from-primary/5 via-secondary/5 to-accent/5" />
       <div className="absolute top-20 right-10 w-72 h-72 bg-primary/20 rounded-full blur-3xl" />
