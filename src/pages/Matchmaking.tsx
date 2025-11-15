@@ -24,10 +24,10 @@ const Matchmaking = () => {
   ];
 
   return (
-    <div className="min-h-screen bg-background">
+    <div className="min-h-screen bg-background flex flex-col">
       <Navigation />
       
-      <main className="container mx-auto px-4 pt-24 pb-16 min-h-[calc(100vh-80px)]">
+      <main className="container mx-auto px-4 pt-24 pb-16 flex-1">
         <div className="max-w-6xl mx-auto">
           <Button variant="ghost" onClick={() => navigate('/')} className="mb-6">
             <ArrowLeft className="mr-2 h-4 w-4" />
