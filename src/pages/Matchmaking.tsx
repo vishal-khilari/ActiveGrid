@@ -27,7 +27,7 @@ const Matchmaking = () => {
     <div className="min-h-screen bg-background">
       <Navigation />
       
-      <main className="container mx-auto px-4 pt-24 pb-16">
+      <main className="container mx-auto px-4 pt-24 pb-16 min-h-[calc(100vh-80px)]">
         <div className="max-w-6xl mx-auto">
           <Button variant="ghost" onClick={() => navigate('/')} className="mb-6">
             <ArrowLeft className="mr-2 h-4 w-4" />
