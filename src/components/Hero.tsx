@@ -26,7 +26,7 @@ const Hero = () => {
           </div>
 
           {/* Main Heading */}
-          <h1 className="text-5xl md:text-7xl font-bold leading-tight">
+          <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold leading-tight px-4">
             Connect. Play.{" "}
             <span className="bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent">
               Compete.
@@ -34,25 +34,25 @@ const Hero = () => {
           </h1>
 
           {/* Description */}
-          <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
+          <p className="text-lg sm:text-xl text-muted-foreground max-w-2xl mx-auto px-4">
             The ultimate sports community platform connecting players, facilitating bookings, 
             and managing facilities all in one place.
           </p>
 
           {/* CTA Buttons */}
-          <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
+          <div className="flex flex-col sm:flex-row items-center justify-center gap-4 px-4 w-full sm:w-auto">
             <Button 
               size="lg" 
-              className="bg-gradient-hero shadow-glow text-lg px-8 py-6 group" 
+              className="bg-gradient-hero shadow-glow text-base sm:text-lg px-6 sm:px-8 py-5 sm:py-6 group w-full sm:w-auto" 
               onClick={() => { 
                 sendEvent("button_clicked", { button: "find_players_now", location: "hero" }); 
                 setShowRegistration(true);
               }}
             >
-              <Play className="mr-2 h-5 w-5 group-hover:scale-110 transition-transform" />
+              <Play className="mr-2 h-4 sm:h-5 w-4 sm:w-5 group-hover:scale-110 transition-transform" />
               Find Players Now
             </Button>
-            <Button size="lg" variant="outline" className="text-lg px-8 py-6" onClick={() => { sendEvent("button_clicked", { button: "explore_grounds", location: "hero" }); navigate('/discovery'); }}>
+            <Button size="lg" variant="outline" className="text-base sm:text-lg px-6 sm:px-8 py-5 sm:py-6 w-full sm:w-auto" onClick={() => { sendEvent("button_clicked", { button: "explore_grounds", location: "hero" }); navigate('/discovery'); }}>
               Explore Grounds
             </Button>
           </div>
