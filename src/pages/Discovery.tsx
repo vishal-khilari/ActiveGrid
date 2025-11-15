@@ -34,14 +34,14 @@ const Discovery = () => {
             Back to Home
           </Button>
           
-          <div className="text-center mb-12">
-            <h1 className="text-4xl md:text-5xl font-bold mb-4">
+          <div className="text-center mb-8 sm:mb-12 px-4">
+            <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold mb-4">
               Discover Nearby{" "}
               <span className="bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent">
                 Sports Venues
               </span>
             </h1>
-            <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
+            <p className="text-base sm:text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto">
               Find players, grounds, and events near you with real-time availability
             </p>
           </div>
@@ -64,7 +64,7 @@ const Discovery = () => {
 
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 mb-8">
             <div className="lg:col-span-2">
-              <Card className="p-0 overflow-hidden h-[600px]">
+              <Card className="p-0 overflow-hidden h-[400px] sm:h-[500px] lg:h-[600px]">
                 <Map />
               </Card>
             </div>
