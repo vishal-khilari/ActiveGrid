@@ -18,7 +18,7 @@ const Hero = () => {
       <div className="absolute bottom-10 left-10 w-72 h-72 bg-secondary/20 rounded-full blur-3xl" />
 
       <div className="container mx-auto px-4 relative z-10 py-20">
-        <div className="max-w-4xl mx-auto text-center space-y-6">
+        <div className="max-w-4xl mx-auto text-center space-y-8">
           {/* Badge */}
           <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-card border border-border shadow-md">
             <span className="w-2 h-2 bg-success rounded-full animate-pulse" />

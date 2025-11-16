@@ -27,11 +27,11 @@ const CTA = () => {
             Join thousands of players already using ActiveGridX to connect, compete, and achieve their sports goals
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4 px-4 w-full sm:w-auto">
-            <Button size="lg" className="bg-gradient-hero shadow-glow text-base sm:text-lg px-6 sm:px-8 py-5 sm:py-6 group w-full sm:w-auto" onClick={() => { sendEvent("button_clicked", { button: "start_playing_today", location: "cta" }); window.scrollTo(0, 0); navigate('/matchmaking'); }}>
+            <Button size="lg" className="bg-gradient-hero shadow-glow text-base sm:text-lg px-6 sm:px-8 py-5 sm:py-6 group w-full sm:w-auto" onClick={() => { sendEvent("button_clicked", { button: "start_playing_today", location: "cta" }); navigate('/matchmaking'); }}>
               Start Playing Today
               <ArrowRight className="ml-2 h-4 sm:h-5 w-4 sm:w-5 group-hover:translate-x-1 transition-transform" />
             </Button>
-            <Button size="lg" variant="outline" className="text-base sm:text-lg px-6 sm:px-8 py-5 sm:py-6 w-full sm:w-auto" onClick={() => { sendEvent("button_clicked", { button: "list_your_ground", location: "cta" }); window.scrollTo(0, 0); navigate('/booking'); }}>
+            <Button size="lg" variant="outline" className="text-base sm:text-lg px-6 sm:px-8 py-5 sm:py-6 w-full sm:w-auto" onClick={() => { sendEvent("button_clicked", { button: "list_your_ground", location: "cta" }); navigate('/booking'); }}>
               List Your Ground
             </Button>
           </div>
